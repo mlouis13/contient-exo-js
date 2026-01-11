@@ -1,0 +1,116 @@
+// ex01.js
+
+function findMax(arr) {
+  let nombreplushaut = Number.MIN_SAFE_INTEGER
+  for(let i = 0; i< arr.length; i++){
+    if (nombreplushaut  < arr[i]){
+      nombreplushaut = arr[i]
+    }
+  }
+	return nombreplushaut
+}
+
+// Exemples de test:
+console.log(findMax([1, 3, 7, 2])); // Résultat attendu : 7
+console.log(findMax([-5, -1, -10])); // Résultat attendu : -1
+console.log(findMax([88, 89, -10]));
+
+
+
+// ex08.js
+
+function containsElement(arr, element) {
+  let boolean = false;
+	for(let i = 0; i < arr.length;i++){
+      if (element === arr[i]){
+        boolean = true;
+        break;
+        }
+      else boolean = false ;
+    }
+  return boolean;
+}
+
+// Exemples de test:
+console.log(containsElement([1, 2, 3], 2)); // Résultat attendu : true
+console.log(containsElement([4, 5, 6], 1)); // Résultat attendu : false
+console.log(containsElement([4, 5, 6], 6)); 
+
+
+
+
+function sumEvenNumbers(arr) {
+	let pair = [];
+    let total = 0;
+    for(let i = 0; i < arr.length ;i++){
+      if(arr[i]% 2 === 0){
+        pair.push(arr[i])
+      }
+    }
+  for(let i = 0 ; i < pair.length ; i++){
+    total += pair[i];
+  }
+  return total
+}
+
+// Exemples de test:
+console.log(sumEvenNumbers([1, 2, 3, 4])); // Résultat attendu : 6
+console.log(sumEvenNumbers([7, 11, 18])); // Résultat attendu : 18
+console.log(sumEvenNumbers([7, 11, 18,286]));
+
+
+
+
+
+// ex10.js
+
+function calculateAverage(arr) {
+    let total = 0
+    for(let i = 0; i < arr.length;i++){
+      total += arr[i]
+    }
+  return total / arr.length
+}
+
+// Exemples de test:
+console.log(calculateAverage([2, 4, 6, 8])); // Résultat attendu : 5
+console.log(calculateAverage([10, 20, 30])); // Résultat attendu : 20
+console.log(calculateAverage([49, 39, 68]))
+
+
+
+
+// ex12.js
+
+function reverseArray(arr) {
+  let reversed = [];
+	for(let i = arr.length -1 ; i > -1; i--){
+      reversed.push(arr[i])
+    }
+      return reversed
+}
+
+// Exemples de test:
+console.log(reverseArray([1, 2, 3])); // Résultat attendu : [3, 2, 1]
+console.log(reverseArray([10, 20, 30])); // Résultat attendu : [30, 20, 10]
+console.log(reverseArray([10, 20, 40, 50]));
+
+
+
+
+
+
+
+
+
+
+celui la est a faire 
+// ex11.js
+
+function countAboveThreshold(arr, threshold) {
+	// Écrire le code ici
+}
+
+// Exemples de test:
+console.log(countAboveThreshold([1, 5, 10, 15], 8)); // Résultat attendu : 2
+console.log(countAboveThreshold([3, 2, 1], 5)); // Résultat attendu : 0
